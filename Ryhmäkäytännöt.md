@@ -6,3 +6,17 @@ Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuraavat muutokset:
 * Lukitus voidaan avata vain järjestelmänvalvojan toimesta
 * Virheellisten salasanojen laskuri nollaantuu 24 tunnissa
 * Pakotettu uloskirjaus sallittujen kirjautumisaikojen ulkopuolella
+
+## Skripti ryhmäkäytäntöjen dokumentointiin
+
+Ryhmäkäytännöt voi dokumentoida skriptin `GPORaportti.ps1` avulla.
+```Powershell
+# Skripti, joka tuottaa html-phjaisen raportin ryhmäkäyttänöistä
+
+# Kysytään käyttäjätlä tiedoston nimi ja polku
+
+$Tiedosto = Read-Host -Prompt "Anna tiedoston polku ja nimi"
+
+#Luodaan kaikki GPO:t sisältävä HTML-raportti ja tallennetaan se
+Get-GPOReport -All -ReportType Html -Path $Tiedosto
+```
