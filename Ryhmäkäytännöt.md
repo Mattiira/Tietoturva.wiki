@@ -11,7 +11,7 @@ Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuraavat muutokset:
 
 Ryhmäkäytännöt voi dokumentoida skriptin `GPORaportti.ps1` avulla.
 ```Powershell
-# Skripti, joka tuottaa html-phjaisen raportin ryhmäkäyttänöistä
+# Skripti, joka tuottaa html-phjaisen raportin ryhmäkäytänönistä
 
 # Kysytään käyttäjätlä tiedoston nimi ja polku
 
